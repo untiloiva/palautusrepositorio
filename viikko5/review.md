@@ -1,0 +1,1 @@
+Pyysin github copilotin katselmoimaan pull requestini ohjeiden mukaan. Copilot ei kuitenkaan havainnut mitään korjattavaa eikä antanut parannusehdotuksia. Pull requestin kommenttissa copilot suosittelee pull requestin hyväksymistä. Koska katselmoinnissa ei pyydetty tekemään lisämuutoksia en niitä tehnyt. 
