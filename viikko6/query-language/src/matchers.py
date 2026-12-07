@@ -10,6 +10,31 @@ class And:
         return True
 
 
+class Or:
+    def __init__(self, *matchers):
+        self._matchers = matchers
+
+    def test(self, player):
+        for matcher in self._matchers:
+            if matcher.test(player):
+                return True
+
+        return False
+
+
+class All:
+    def test(self, player):
+        return True
+
+
+class Not:
+    def __init__(self, matcher):
+        self._matcher = matcher
+
+    def test(self, player):
+        return not self._matcher.test(player)
+
+
 class PlaysIn:
     def __init__(self, team):
         self._team = team
@@ -27,3 +52,11 @@ class HasAtLeast:
         player_value = getattr(player, self._attr)
 
         return player_value >= self._value
+
+
+class HasFewerThan:
+    def __init__(self, value, attr):
+        self._matcher = Not(HasAtLeast(value, attr))
+
+    def test(self, player):
+        return self._matcher.test(player)

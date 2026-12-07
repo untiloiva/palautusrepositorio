@@ -1,16 +1,19 @@
 from statistics import Statistics
 from player_reader import PlayerReader
-from matchers import And, HasAtLeast, PlaysIn
+from query_builder import QueryBuilder
 
 def main():
     url = "https://studies.cs.helsinki.fi/nhlstats/2024-25/players.txt"
     reader = PlayerReader(url)
     stats = Statistics(reader)
 
-    matcher = And(
-        HasAtLeast(5, "goals"),
-        HasAtLeast(20, "assists"),
-        PlaysIn("PHI")
+    query = QueryBuilder()
+    matcher = (
+        query
+        .has_at_least(5, "goals")
+        .has_at_least(20, "assists")
+        .plays_in("PHI")
+        .build()
     )
 
     for player in stats.matches(matcher):
