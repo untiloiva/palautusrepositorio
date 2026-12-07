@@ -1,0 +1,4 @@
+- Agentin ensimmäinen suunnitelma näytti oikein sujuvalta kattavien ohjeiden takia. En nähnyt siinä oikeastaan mitään parannettavaaa pyysin vain lisäämään not-opertaation, joka paransi koodia hieman.
+- Agentti toteutti suunnitelmaa toteutusvaiheessa esim. matcherien ehtologiikkaa ei toteutettu uudelleen ja muutkin vaatimukset saavutettiin.
+- Agentin tuottama koodi on varsinaisen selkeää ja helposti ymmärrettävää sekä myös rakenteeltaan selkeää ja mielestäni tyytyväisesti faktoroitua.
+- Opin tehtävässä miten käyttää /plan tilaa ja miten se auttaa oikeanlaisen lopputuloksen ja koodin luomista enemmän kuin ensin koodin tuottamista ja sitten muutoksien pyytämnistä. Hyvä suunnittelu tekee kaikesta helpompaa.
